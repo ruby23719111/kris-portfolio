@@ -2,7 +2,7 @@
 
 A Next.js portfolio for graduate and junior IT roles in Australia (software development, business analysis, IT consulting).
 
-The homepage is written for two readers: a recruiter scanning for 30 seconds, and a hiring manager who wants to see how Kris works. In order: headline and résumé link, an "at a glance" strip (target roles, availability, work rights, location), three selected projects, five more in a list, skills, experience, about and contact. Every project also has its own case page at `/projects/<slug>`.
+The homepage is written for two readers: a recruiter scanning for 30 seconds, and a hiring manager who wants to see how Kris works. In order: headline and contact links, an "at a glance" strip (target roles, availability, work rights, location), three selected projects, five more in a list, skills, experience, about and contact. Every project also has its own case page at `/projects/<slug>`.
 
 ## Run
 
@@ -22,8 +22,8 @@ The existing Vercel project remains the deployment target. Push to a branch, che
 
 - `src/data/profile.js` — headline, at-a-glance facts, skills, experience, education, about text and photos.
 - `src/data/projects.js` — all eight projects: order, featured flag, cover images, highlights, case-page content. Junior Ranger also has `architecture`, `video` and `phases` (the Phase 1 → Phase 2 comparison).
-- `src/data/site.js` — email, links and the résumé path.
-- `public/resume.pdf` — the résumé behind every "Résumé (PDF)" link. Replace this file to update it.
+- `src/data/site.js` — email and external profile links.
+- `public/resume.pdf` — the PDF at its direct URL.
 - `src/app/globals.css` — all styles. Colours and fonts are tokens at the top.
 - `src/app/fonts/` — self-hosted Schibsted Grotesk and IBM Plex Mono (SIL Open Font License), so builds don't depend on Google Fonts.
 

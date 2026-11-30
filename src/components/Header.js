@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { resumeHref, resumeLabel, site } from "@/data/site";
 
 const sections = [
   ["work", "Work"],
@@ -87,14 +86,6 @@ export default function Header() {
               {label}
             </Link>
           ))}
-          <a
-            className="nav-resume"
-            href={resumeHref}
-            target={site.resume ? "_blank" : undefined}
-            rel={site.resume ? "noopener noreferrer" : undefined}
-          >
-            {resumeLabel}
-          </a>
         </nav>
       </div>
     </header>

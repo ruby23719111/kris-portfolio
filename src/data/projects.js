@@ -352,7 +352,7 @@ export const projects = [
       { title: "Content, design and front end.", text: "One data file drives the homepage and every case page, built with the Next.js App Router, next/font and next/image." },
     ],
     decisions: [
-      { title: "Answer the recruiter’s questions first.", text: "Role, availability, work rights and location sit right under the introduction, and the résumé is one click away." },
+      { title: "Answer the recruiter’s questions first.", text: "Role, availability, work rights and location sit right under the introduction." },
       { title: "Real evidence only.", text: "Real screenshots, a real demo video and links to code. No stock images or made-up numbers." },
     ],
     outcome: ["Static pages, fast on a phone, and every project has its own link to share."],

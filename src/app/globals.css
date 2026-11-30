@@ -240,11 +240,6 @@ button {
   text-decoration: underline;
 }
 
-.main-nav .nav-resume {
-  font-weight: 500;
-  text-decoration: underline;
-}
-
 .menu-toggle {
   display: none;
   min-height: 44px;

@@ -1,4 +1,4 @@
-import { resumeHref, resumeLabel, site } from "@/data/site";
+import { site } from "@/data/site";
 import SmartLink from "./SmartLink";
 
 export default function Contact() {
@@ -15,9 +15,6 @@ export default function Contact() {
         consulting.
       </p>
       <div className="link-row">
-        <a className="link-primary" href={resumeHref} target="_blank" rel="noopener noreferrer">
-          {resumeLabel}
-        </a>
         <SmartLink href={site.linkedin}>LinkedIn</SmartLink>
         <SmartLink href={site.github}>GitHub</SmartLink>
       </div>
