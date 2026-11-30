@@ -6,7 +6,7 @@ import ProjectList from "@/components/ProjectList";
 import SmartLink from "@/components/SmartLink";
 import { about, communityPhotos, glance, intro, skills } from "@/data/profile";
 import { featuredProjects, otherProjects } from "@/data/projects";
-import { resumeHref, site } from "@/data/site";
+import { site } from "@/data/site";
 
 export const metadata = { alternates: { canonical: "/" } };
 
@@ -19,9 +19,6 @@ export default function Home() {
             <h1 id="hero-title">{intro.title}</h1>
             <p className="hero-lead">{intro.lead}</p>
             <div className="link-row hero-actions">
-              <a className="button" href={resumeHref} target="_blank" rel="noopener noreferrer">
-                Download résumé (PDF)
-              </a>
               <a href={`mailto:${site.email}`}>{site.email}</a>
               <SmartLink href={site.linkedin}>LinkedIn</SmartLink>
               <SmartLink href={site.github}>GitHub</SmartLink>

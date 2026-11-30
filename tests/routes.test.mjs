@@ -59,8 +59,7 @@ test("Recruiter essentials are on the first screen of the homepage", async () =>
     assert.ok(html.includes(escapeHtml(item.value)), `${item.label}: value`);
   }
   assert.ok(html.indexOf('aria-label="At a glance"') < html.indexOf('id="work"'), "At a glance comes before the work");
-  assert.equal(site.resume, "/resume.pdf");
-  assert.ok(html.includes('href="/resume.pdf"'), "Résumé is one click away");
+  assert.ok(!html.includes('href="/resume.pdf"'), "The homepage has no résumé download link");
   assert.ok(html.includes(`mailto:${site.email}`));
   assert.ok(!html.includes("ruby23719111@gmail.com"), "Only the job-search email is published");
 });
@@ -106,7 +105,7 @@ test("Every image used on the site is a real local file with dimensions", async 
 });
 
 test("Résumé PDF is served", async () => {
-  const response = await fetch(base + site.resume, { method: "HEAD" });
+  const response = await fetch(base + "/resume.pdf", { method: "HEAD" });
   assert.equal(response.status, 200);
   assert.ok(response.headers.get("content-type")?.startsWith("application/pdf"));
 });
